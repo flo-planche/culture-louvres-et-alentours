@@ -4,26 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Culture Louvres & Alentours | Association culturelle du Val d'Oise</title>
-    <meta name="description" content="Association culturelle loi 1901 à Louvres (Val d'Oise) : Hoppy Music Festival, actions locales et mécénat culturel dans le Nord-Est du 95.">
-    <meta name="keywords" content="association culturelle Louvres, mécénat Val d'Oise, Hoppy Music Festival, association loi 1901 95380, culture Val d'Oise, événements Louvres, don association Louvres, association 95">
+    <meta name="description" content="Association loi 1901 de Louvres (Val-d'Oise) : nous organisons le Hoppy Music Festival et les Hoppy Music Sessions, et tenons buvette et scène sur les événements de la ville, comme le Téléthon.">
     <meta name="robots" content="index, follow">
     <meta name="author" content="Culture Louvres & Alentours">
-    <link rel="canonical" href="https://culturelouvresetalentours.fr/">
+    <link rel="canonical" href="https://www.culturelouvresetalentours.fr/">
 
     <!-- Open Graph -->
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="Culture Louvres & Alentours">
     <meta property="og:locale" content="fr_FR">
-    <meta property="og:title" content="Culture Louvres & Alentours — Association culturelle du Val d'Oise">
-    <meta property="og:description" content="Association culturelle loi 1901 à Louvres (95) : Hoppy Music Festival, actions locales sur le territoire et mécénat culturel dans le Val d'Oise.">
-    <meta property="og:url" content="https://culturelouvresetalentours.fr/">
-    <meta property="og:image" content="https://culturelouvresetalentours.fr/assets/images/hoppy-music-festival-2026.jpg">
+    <meta property="og:title" content="Culture Louvres & Alentours, association culturelle à Louvres (95)">
+    <meta property="og:description" content="Association loi 1901 de Louvres (95) : Hoppy Music Festival, Hoppy Music Sessions, buvette et scène sur les événements de la ville.">
+    <meta property="og:url" content="https://www.culturelouvresetalentours.fr/">
+    <meta property="og:image" content="https://www.culturelouvresetalentours.fr/assets/images/hoppy-music-festival-2026.jpg">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Culture Louvres & Alentours — Association culturelle du Val d'Oise">
-    <meta name="twitter:description" content="Association culturelle loi 1901 à Louvres (95) : Hoppy Music Festival, actions locales sur le territoire et mécénat culturel dans le Val d'Oise.">
-    <meta name="twitter:image" content="https://culturelouvresetalentours.fr/assets/images/hoppy-music-festival-2026.jpg">
+    <meta name="twitter:title" content="Culture Louvres & Alentours, association culturelle à Louvres (95)">
+    <meta name="twitter:description" content="Association loi 1901 de Louvres (95) : Hoppy Music Festival, Hoppy Music Sessions, buvette et scène sur les événements de la ville.">
+    <meta name="twitter:image" content="https://www.culturelouvresetalentours.fr/assets/images/hoppy-music-festival-2026.jpg">
 
     <link rel="icon" type="image/jpeg" href="assets/images/fav-CLA.jpg">
     <link rel="apple-touch-icon" href="assets/images/fav-CLA.jpg">
@@ -40,24 +39,33 @@
     {
         "@context": "https://schema.org",
         "@type": "NGO",
-        "name": "Culture Louvres & Alentours",
-        "url": "https://culturelouvresetalentours.fr/",
-        "logo": "https://culturelouvresetalentours.fr/assets/images/logo-black.png",
-        "description": "Association culturelle loi 1901 basée à Louvres, dans le Val d'Oise, organisatrice du Hoppy Music Festival et des Hoppy Music Sessions, et engagée dans des actions locales sur son territoire.",
+        "@id": "https://www.culturelouvresetalentours.fr/#association",
+        "name": "Culture Louvres et Alentours",
+        "alternateName": "Culture Louvres & Alentours",
+        "url": "https://www.culturelouvresetalentours.fr/",
+        "logo": "https://www.culturelouvresetalentours.fr/assets/images/logo-black.png",
+        "description": "Association loi 1901 basée à Louvres (Val-d'Oise), organisatrice du Hoppy Music Festival et des Hoppy Music Sessions. Elle tient aussi buvette et scène sur des événements de la ville, comme le Téléthon.",
         "foundingDate": "2023",
+        "brand": {
+            "@type": "Brand",
+            "name": "Hoppy Music",
+            "url": "https://www.hoppymusic.fr/"
+        },
         "sameAs": [
+            "https://www.wikidata.org/wiki/Q142380423",
+            "https://www.helloasso.com/associations/culture-louvres-et-alentours",
             "https://www.instagram.com/hoppymusic_festival/",
-            "https://www.facebook.com/hoppymusicfestival",
-            "https://www.helloasso.com/associations/culture-louvres-et-alentours"
+            "https://www.facebook.com/hoppymusicfestival"
         ],
         "address": {
             "@type": "PostalAddress",
+            "streetAddress": "15 rue de Paris",
             "addressLocality": "Louvres",
             "postalCode": "95380",
-            "addressRegion": "Val d'Oise",
+            "addressRegion": "Île-de-France",
             "addressCountry": "FR"
         },
-        "areaServed": "Val d'Oise"
+        "areaServed": "Val-d'Oise"
     }
     </script>
 
@@ -572,6 +580,18 @@
 
         .footer-link:hover { color: var(--brand-coral); }
 
+        .footer-legal {
+            border-top: 1px solid var(--color-border);
+            padding: var(--space-lg) 0;
+            font-size: 12px;
+            color: var(--color-text-secondary);
+            max-width: 760px;
+        }
+        .footer-legal h3 { font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; margin-bottom: var(--space-sm); color: var(--color-ink); }
+        .footer-legal p { margin-bottom: var(--space-sm); }
+
+        .hero p a, .section-header p a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+
         .footer-bottom {
             border-top: 1px solid var(--color-border);
             padding-top: var(--space-lg);
@@ -638,10 +658,10 @@
     <header class="hero">
         <p class="eyebrow" style="color: var(--brand-orange);">Culture Louvres & Alentours</p>
         <h1>L'association culturelle de Louvres et du Nord-Est Val d'Oise</h1>
-        <p>Née en 2023 à Louvres, Culture Louvres & Alentours fait vivre la scène locale toute l'année : concerts, scènes ouvertes, un grand festival open air, et un engagement citoyen sur le territoire.</p>
+        <p>Née en 2023 à Louvres, l'association organise le <a href="https://www.hoppymusic.fr/">Hoppy Music Festival et les Hoppy Music Sessions</a>. Elle donne aussi un coup de main aux événements de la ville : buvette, scène, sono.</p>
         <div class="hero-actions">
-            <a href="#mecenat" class="btn-primary">Devenir mécène</a>
-            <a href="#projets" class="btn-secondary">Découvrir nos projets</a>
+            <a href="#projets" class="btn-primary">Nos événements</a>
+            <a href="#mecenat" class="btn-secondary">Nous soutenir</a>
         </div>
     </header>
 
@@ -672,7 +692,7 @@
             <div class="section-header reveal">
                 <p class="eyebrow">Nos projets</p>
                 <h2>Nos événements musicaux</h2>
-                <p>Un festival annuel en point d'orgue, et des Hoppy Music Sessions plus intimistes pour faire vivre la scène locale toute l'année.</p>
+                <p>Un festival en plein air en septembre (éditions 2024 et 2026), et des soirées plus petites, les Hoppy Music Sessions, entre deux. Programme, dates et photos sur <a href="https://www.hoppymusic.fr/">hoppymusic.fr</a>.</p>
             </div>
             <div class="project-tiles">
                 <div class="project-tile reveal">
@@ -680,11 +700,11 @@
                         <img src="assets/images/hoppy-music-festival-live.jpg" alt="Concert du Hoppy Music Festival à Louvres" loading="lazy">
                     </div>
                     <div class="project-tile-content">
-                        <span class="action-role">Festival annuel</span>
+                        <span class="action-role">Plein air, septembre</span>
                         <h3>Hoppy Music Festival</h3>
-                        <p>Notre grand rendez-vous : artistes locaux, foodtrucks, artisans et bières artisanales pour une journée conviviale à Louvres.</p>
+                        <p>Notre grand rendez-vous à Louvres : une journée de concerts avec des artistes de la région, des foodtrucks, des artisans et de la bière artisanale.</p>
                         <div class="stat"><strong>2</strong><span>Éditions organisées</span></div>
-                        <a href="https://hoppymusic.fr" target="_blank" class="btn-primary">Découvrir le festival</a>
+                        <a href="https://www.hoppymusic.fr/festival/" class="btn-primary">Le Hoppy Music Festival</a>
                     </div>
                 </div>
                 <div class="project-tile reveal reveal-delay-1">
@@ -692,11 +712,11 @@
                         <img src="assets/images/hoppy-music-session-live.jpg" alt="Concert lors d'une Hoppy Music Session" loading="lazy">
                     </div>
                     <div class="project-tile-content">
-                        <span class="action-role">Format intimiste</span>
+                        <span class="action-role">Soirées à thème</span>
                         <h3>Hoppy Music Sessions</h3>
-                        <p>Entre deux éditions du festival, nos Sessions font vivre la scène locale toute l'année : scènes ouvertes, plateaux d'artistes émergents et soirées acoustiques.</p>
+                        <p>Entre deux festivals, une soirée dans un lieu du coin, avec un thème à chaque fois : concert à la Grange à Dîmes d'Écouen, nuit électronique à la Brasserie d'Orville, édition Roller au gymnase, Session Jazz à l'Espace Culturel Bernard-Dague.</p>
                         <div class="stat"><strong>4</strong><span>Sessions organisées</span></div>
-                        <a href="https://hoppymusic.fr" target="_blank" class="btn-primary">Voir les prochaines dates</a>
+                        <a href="https://www.hoppymusic.fr/sessions/" class="btn-primary">Les Hoppy Music Sessions</a>
                     </div>
                 </div>
             </div>
@@ -709,9 +729,17 @@
             <div class="section-header reveal">
                 <p class="eyebrow">Sur le terrain</p>
                 <h2>Nos actions locales</h2>
-                <p>Au-delà de nos propres événements, nous accompagnons les acteurs de notre territoire — gestion de buvette, et parfois programmation artistique.</p>
+                <p>Nous donnons aussi un coup de main sur les événements de la ville et des associations : buvette, scène et sono, parfois la programmation.</p>
             </div>
             <div class="actions-grid">
+                <div class="action-card reveal">
+                    <div class="action-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9.5-9A5 5 0 0112 5a5 5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
+                    </div>
+                    <span class="action-role">Buvette, scène, sono</span>
+                    <h3>Téléthon 2026</h3>
+                    <p>Le 4 décembre 2026, pour le lancement du Téléthon à Louvres organisé par la ville au gymnase Jean-Colignon, nous avons tenu la buvette, avec les bières de la Brasserie d'Orville, ainsi que la scène et la sono. Platband en concert, JayP aux platines, entrée à prix libre au profit du Téléthon.</p>
+                </div>
                 <div class="action-card reveal">
                     <div class="action-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 20v-2a4 4 0 00-4-4H7a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 20v-2a4 4 0 00-3-3.87"/><path d="M16 3.13a4 4 0 010 7.75"/></svg>
@@ -736,14 +764,6 @@
                     <h3>Halloween</h3>
                     <p>Nous assurons la buvette de cet événement familial organisé par la ville, dans une ambiance festive pour petits et grands déguisés.</p>
                 </div>
-                <div class="action-card reveal">
-                    <div class="action-icon">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-9.5-9A5 5 0 0112 5a5 5 0 019.5 6c-2.5 4.5-9.5 9-9.5 9z"/></svg>
-                    </div>
-                    <span class="action-role">Buvette</span>
-                    <h3>Téléthon</h3>
-                    <p>Nous tenons la buvette aux côtés des autres associations locales, dans un esprit de solidarité et d'entraide propre à notre territoire.</p>
-                </div>
                 <div class="action-card action-card-cta reveal reveal-delay-1">
                     <div class="action-icon">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>
@@ -764,7 +784,7 @@
                     <p class="eyebrow" style="color: var(--brand-orange);">Mécénat & partenaires</p>
                     <h2>Soutenez une association culturelle locale</h2>
                     <p>Chaque événement que nous organisons demande du temps, de l'énergie et des ressources. Le mécénat d'entreprise et les dons individuels nous permettent de pérenniser nos actions, de soutenir les artistes émergents et de renforcer notre engagement sur le territoire.</p>
-                    <a href="https://www.helloasso.com/associations/culture-louvres-et-alentours" target="_blank" class="btn-primary">Faire un don via HelloAsso</a>
+                    <a href="https://www.helloasso.com/associations/culture-louvres-et-alentours" target="_blank" rel="noopener" class="btn-primary">Faire un don via HelloAsso</a>
                 </div>
                 <ul class="mecenat-points">
                     <li>Développement culturel local et éco-responsable</li>
@@ -812,16 +832,22 @@
                     <a href="#projets" class="footer-link">Nos projets</a>
                     <a href="#actions" class="footer-link">Nos actions</a>
                     <a href="#mecenat" class="footer-link">Mécénat</a>
+                    <a href="https://www.hoppymusic.fr/" class="footer-link">hoppymusic.fr</a>
                 </div>
                 <div class="footer-col">
                     <h3>Contact</h3>
                     <a href="#" class="footer-link email-link">Nous écrire</a>
-                    <a href="https://www.instagram.com/hoppymusic_festival/" target="_blank" class="footer-link">Instagram</a>
-                    <a href="https://www.facebook.com/hoppymusicfestival" target="_blank" class="footer-link">Facebook</a>
-                    <a href="https://www.helloasso.com/associations/culture-louvres-et-alentours" target="_blank" class="footer-link">HelloAsso</a>
+                    <a href="https://www.instagram.com/hoppymusic_festival/" target="_blank" rel="noopener" class="footer-link">Instagram</a>
+                    <a href="https://www.facebook.com/hoppymusicfestival" target="_blank" rel="noopener" class="footer-link">Facebook</a>
+                    <a href="https://www.helloasso.com/associations/culture-louvres-et-alentours" target="_blank" rel="noopener" class="footer-link">HelloAsso</a>
                 </div>
             </div>
-            <div class="footer-bottom">© 2026 Culture Louvres & Alentours — Louvres, Val d'Oise</div>
+            <div class="footer-legal" id="mentions-legales">
+                <h3>Mentions légales</h3>
+                <p>Site édité par Culture Louvres et Alentours, association loi 1901, 15 rue de Paris, 95380 Louvres. Directeur de la publication : le président de l'association. Hébergement : Vercel Inc., 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis.</p>
+                <p>Les photos ont été prises pendant nos événements. Vous êtes sur une photo et souhaitez qu'elle soit retirée ? <a href="#" class="email-link">Écrivez-nous</a>, on la retire. Ce site ne dépose aucun cookie.</p>
+            </div>
+            <div class="footer-bottom">© 2026 Culture Louvres et Alentours, Louvres (Val-d'Oise) · <a href="#mentions-legales">Mentions légales</a></div>
         </div>
     </footer>
 
